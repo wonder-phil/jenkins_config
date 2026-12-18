@@ -25,7 +25,7 @@ jobs:
           cpsScm {
             scm {
               git {
-                remote { url('https://github.com/wonder-phil/https://github.com/wonder-phil/jenkins_config.git'); credentials('github') }
+                remote { url('https://github.com/wonder-phil/sha256-maven-jenkins.git'); credentials('github') }
                 branch('*/main')
               }
             }
