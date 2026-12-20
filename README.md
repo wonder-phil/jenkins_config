@@ -26,7 +26,7 @@ docker compose down
 
 docker compose build --no-cache --pull jenkins
 
-docker compose up -d
+docker compose up -d --force-recreate
 
 docker images
 
