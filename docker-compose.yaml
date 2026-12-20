@@ -1,11 +1,15 @@
 services:
   jenkins:
-    build: .
+    build:
+      context: .
+      dockerfile: Dockerfile
     ports:
       - "8080:8080"
       - "50000:50000"
-    env_file: .env
+    env_file:
+      - .env
     volumes:
       - jenkins_home:/var/jenkins_home
+
 volumes:
   jenkins_home:
