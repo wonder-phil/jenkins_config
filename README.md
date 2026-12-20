@@ -15,6 +15,11 @@ newgrp docker
 
 docker system prune -a --volumes
 
+> since this repo is jenkins_config we now connect to it
+
+cd jenkins_config
+
+
 docker volume create jks
 
 docker compose down
