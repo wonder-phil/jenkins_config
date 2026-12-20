@@ -1,6 +1,19 @@
 # jenkins_config
 ## Start fresh
+sudo apt update
+
+sudo apt install -y docker.io git jq openssl python3
+
+sudo groupadd docker
+
+sudo usermod -aG docker $USER
+
+newgrp docker
+
+
 docker system prune -a --volumes
+
+docker volume create jks
 
 docker compose down
 
@@ -11,3 +24,10 @@ docker compose up -d
 docker images
 
 docker run --name jenkins -p 8089:8080 -id -v jks:/var/jenkins_home  jenkins_config-jenkins
+
+> Point a browser to http://localhost:8089
+
+> Get Jenkins password for .env
+
+docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
+
